@@ -1,1 +1,2 @@
-Welcome to the magazine wiki!
+Welcome to the magazine wiki! wow
+
